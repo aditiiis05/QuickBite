@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBite | Online Food Delivery</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">🍔 QuickBite</a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li>
+                <a href="cart.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Cart
+                    <span id="cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Delicious Food Delivered To Your Door</h1>
+        <p>Order Veg &amp; Non-Veg food from the best restaurants near you.<br>Fast Delivery • Fresh Food • Best Prices</p>
+        <a href="menu.html" class="btn">Order Now</a>
+        <a href="restaurants.html" class="btn btn-outline">Explore Restaurants</a>
+    </div>
+</section>
+
+<!-- ================= SEARCH ================= -->
+<section class="search-section">
+    <h2>Find Your Favourite Food</h2>
+    <div class="home-search-wrap">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="searchBox" placeholder="Search Pizza, Burger, Biryani...">
+        <button id="searchBtn">Search</button>
+    </div>
+</section>
+
+<!-- ================= STATS ================= -->
+<section class="stats-section">
+    <div class="stats-container">
+        <div class="stat-box">
+            <i class="fa-solid fa-store"></i>
+            <h3>20+</h3>
+            <p>Restaurants</p>
+        </div>
+        <div class="stat-box">
+            <i class="fa-solid fa-utensils"></i>
+            <h3>200+</h3>
+            <p>Menu Items</p>
+        </div>
+        <div class="stat-box">
+            <i class="fa-solid fa-users"></i>
+            <h3>10K+</h3>
+            <p>Happy Customers</p>
+        </div>
+        <div class="stat-box">
+            <i class="fa-solid fa-motorcycle"></i>
+            <h3>30 mins</h3>
+            <p>Avg Delivery</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOD CATEGORIES ================= -->
+<section class="categories">
+    <h2>Food Categories</h2>
+    <div class="category-container">
+
+        <a href="menu.html?category=pizza" class="category-card">
+            <div class="cat-icon">🍕</div>
+            <h3>Pizza</h3>
+        </a>
+
+        <a href="menu.html?category=burger" class="category-card">
+            <div class="cat-icon">🍔</div>
+            <h3>Burger</h3>
+        </a>
+
+        <a href="menu.html?category=indian" class="category-card">
+            <div class="cat-icon">🍛</div>
+            <h3>Biryani</h3>
+        </a>
+
+        <a href="menu.html?category=chinese" class="category-card">
+            <div class="cat-icon">🍜</div>
+            <h3>Chinese</h3>
+        </a>
+
+        <a href="menu.html?category=indian" class="category-card">
+            <div class="cat-icon">🥞</div>
+            <h3>South Indian</h3>
+        </a>
+
+        <a href="menu.html?category=desserts" class="category-card">
+            <div class="cat-icon">🍰</div>
+            <h3>Desserts</h3>
+        </a>
+
+        <a href="menu.html?category=drinks" class="category-card">
+            <div class="cat-icon">🥤</div>
+            <h3>Drinks</h3>
+        </a>
+
+        <a href="menu.html?category=sandwich" class="category-card">
+            <div class="cat-icon">🥪</div>
+            <h3>Sandwich</h3>
+        </a>
+
+    </div>
+</section>
+
+<!-- ================= FEATURED RESTAURANTS ================= -->
+<section class="home-restaurants">
+    <h2>Popular Restaurants</h2>
+    <div class="home-restaurant-grid">
+
+        <div class="home-rest-card" onclick="window.location.href='restaurant-details.html?restaurant=pizza-palace'">
+            <div class="home-rest-img">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80" alt="Pizza Palace">
+                <span class="home-rest-badge multi">Multi</span>
+            </div>
+            <div class="home-rest-body">
+                <h3>Pizza Palace</h3>
+                <p>🍕 Pizza • Italian • Pasta</p>
+                <div class="home-rest-meta">
+                    <span><i class="fa-solid fa-star"></i> 4.7</span>
+                    <span><i class="fa-regular fa-clock"></i> 30 mins</span>
+                    <span>₹700 for two</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="home-rest-card" onclick="window.location.href='restaurant-details.html?restaurant=bbq-nation'">
+            <div class="home-rest-img">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="BBQ Nation">
+                <span class="home-rest-badge nonveg">Non-Veg</span>
+            </div>
+            <div class="home-rest-body">
+                <h3>BBQ Nation</h3>
+                <p>🍗 Barbecue • Grill</p>
+                <div class="home-rest-meta">
+                    <span><i class="fa-solid fa-star"></i> 4.8</span>
+                    <span><i class="fa-regular fa-clock"></i> 35 mins</span>
+                    <span>₹900 for two</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="home-rest-card" onclick="window.location.href='restaurant-details.html?restaurant=green-garden'">
+            <div class="home-rest-img">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80" alt="Green Garden">
+                <span class="home-rest-badge veg">Veg</span>
+            </div>
+            <div class="home-rest-body">
+                <h3>Green Garden</h3>
+                <p>🥗 Pure Veg • North Indian</p>
+                <div class="home-rest-meta">
+                    <span><i class="fa-solid fa-star"></i> 4.9</span>
+                    <span><i class="fa-regular fa-clock"></i> 25 mins</span>
+                    <span>₹400 for two</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="home-rest-card" onclick="window.location.href='restaurant-details.html?restaurant=biryani-house'">
+            <div class="home-rest-img">
+                <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=600&q=80" alt="Biryani House">
+                <span class="home-rest-badge nonveg">Non-Veg</span>
+            </div>
+            <div class="home-rest-body">
+                <h3>Biryani House</h3>
+                <p>🍛 Biryani • Mughlai</p>
+                <div class="home-rest-meta">
+                    <span><i class="fa-solid fa-star"></i> 4.8</span>
+                    <span><i class="fa-regular fa-clock"></i> 28 mins</span>
+                    <span>₹650 for two</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="home-rest-card" onclick="window.location.href='restaurant-details.html?restaurant=south-delight'">
+            <div class="home-rest-img">
+                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&q=80" alt="South Delight">
+                <span class="home-rest-badge veg">Veg</span>
+            </div>
+            <div class="home-rest-body">
+                <h3>South Delight</h3>
+                <p>🥞 Dosa • Idli • South Indian</p>
+                <div class="home-rest-meta">
+                    <span><i class="fa-solid fa-star"></i> 4.9</span>
+                    <span><i class="fa-regular fa-clock"></i> 20 mins</span>
+                    <span>₹350 for two</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="home-rest-card" onclick="window.location.href='restaurant-details.html?restaurant=mughal-feast'">
+            <div class="home-rest-img">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Mughal Feast">
+                <span class="home-rest-badge nonveg">Non-Veg</span>
+            </div>
+            <div class="home-rest-body">
+                <h3>Mughal Feast</h3>
+                <p>🍖 Mughlai • Nihari • Korma</p>
+                <div class="home-rest-meta">
+                    <span><i class="fa-solid fa-star"></i> 4.9</span>
+                    <span><i class="fa-regular fa-clock"></i> 38 mins</span>
+                    <span>₹950 for two</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+        <a href="restaurants.html" class="btn">View All Restaurants</a>
+    </div>
+</section>
+
+<!-- ================= POPULAR DISHES ================= -->
+<section class="popular-food">
+    <h2>Popular Dishes</h2>
+    <div class="food-container">
+
+        <div class="food-card" onclick="window.location.href='food-details.html'">
+            <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=500&q=80" alt="Margherita Pizza">
+            <h3>Margherita Pizza</h3>
+            <p>🟢 Veg • ₹299</p>
+            <a href="food-details.html" class="btn" onclick="event.stopPropagation()">View Details</a>
+        </div>
+
+        <div class="food-card" onclick="window.location.href='food-details.html'">
+            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=500&q=80" alt="Chicken Biryani">
+            <h3>Chicken Biryani</h3>
+            <p>🔴 Non-Veg • ₹349</p>
+            <a href="food-details.html" class="btn" onclick="event.stopPropagation()">View Details</a>
+        </div>
+
+        <div class="food-card" onclick="window.location.href='food-details.html'">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" alt="Chicken Burger">
+            <h3>Chicken Burger</h3>
+            <p>🔴 Non-Veg • ₹229</p>
+            <a href="food-details.html" class="btn" onclick="event.stopPropagation()">View Details</a>
+        </div>
+
+        <div class="food-card" onclick="window.location.href='food-details.html'">
+            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500&q=80" alt="Paneer Butter Masala">
+            <h3>Paneer Butter Masala</h3>
+            <p>🟢 Veg • ₹259</p>
+            <a href="food-details.html" class="btn" onclick="event.stopPropagation()">View Details</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= OFFERS ================= -->
+<section class="offers">
+    <h2>Today's Offers</h2>
+    <div class="offer-container">
+
+        <div class="offer-card">
+            <i class="fa-solid fa-percent offer-icon"></i>
+            <h3>50% OFF</h3>
+            <p>On Your First Order</p>
+            <a href="offers.html" class="btn btn-white">Grab Now</a>
+        </div>
+
+        <div class="offer-card">
+            <i class="fa-solid fa-motorcycle offer-icon"></i>
+            <h3>Free Delivery</h3>
+            <p>On Orders Above ₹499</p>
+            <a href="menu.html" class="btn btn-white">Order Now</a>
+        </div>
+
+        <div class="offer-card">
+            <i class="fa-solid fa-gift offer-icon"></i>
+            <h3>20% OFF</h3>
+            <p>Weekend Special Deal</p>
+            <a href="offers.html" class="btn btn-white">View Deal</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= WHY US ================= -->
+<section class="why-us">
+    <h2>Why Choose QuickBite?</h2>
+    <div class="why-grid">
+        <div class="why-card">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Fast Delivery</h3>
+            <p>Get your food delivered in under 30 minutes, hot and fresh.</p>
+        </div>
+        <div class="why-card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Safe & Hygienic</h3>
+            <p>All our partner restaurants follow strict hygiene standards.</p>
+        </div>
+        <div class="why-card">
+            <i class="fa-solid fa-tags"></i>
+            <h3>Best Prices</h3>
+            <p>Enjoy great food at affordable prices with daily offers.</p>
+        </div>
+        <div class="why-card">
+            <i class="fa-solid fa-headset"></i>
+            <h3>24/7 Support</h3>
+            <p>Our customer support team is available round the clock.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <div class="footer-content">
+        <h2>🍔 QuickBite</h2>
+        <p>Delicious Food • Fast Delivery • Best Restaurants</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="offers.html">Offers</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+        </div>
+        <p>© 2026 QuickBite. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

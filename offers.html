@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Offers | QuickBite</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Offers CSS -->
+    <link rel="stylesheet" href="css/offers.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- =========================================
+     NAVBAR
+========================================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="index.html">🍔 QuickBite</a>
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="restaurants.html">Restaurants</a>
+            </li>
+
+            <li>
+                <a href="offers.html" class="active">Offers</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+            <li>
+                <a href="login.html">Login</a>
+            </li>
+
+            <li>
+                <a href="cart.html">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Cart
+
+                    <span id="cart-count">0</span>
+
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================================
+     OFFERS BANNER
+========================================= -->
+
+<section class="offers-banner">
+
+    <div class="offers-banner-content">
+
+        <span class="offers-icon">
+            🎁
+        </span>
+
+        <h1>Special Offers</h1>
+
+        <p>
+            Grab the best deals and enjoy your favourite food for less!
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     OFFERS
+========================================= -->
+
+<section class="offers-section">
+
+    <h2>Today's Best Deals</h2>
+
+    <p class="offers-subtitle">
+        Save more on every order with QuickBite.
+    </p>
+
+
+    <div class="offers-grid">
+
+
+        <!-- OFFER 1 -->
+
+        <div class="offer-box">
+
+            <div class="offer-top">
+
+                <div class="offer-icon-box">
+                    <i class="fa-solid fa-percent"></i>
+                </div>
+
+                <span class="offer-tag">
+                    30% OFF
+                </span>
+
+            </div>
+
+            <h3>Flat 30% Off</h3>
+
+            <p>
+                Get 30% off on your first food order.
+            </p>
+
+            <div class="coupon">
+
+                <span>Code: <strong>WELCOME30</strong></span>
+
+                <button class="copy-btn"
+                    data-code="WELCOME30">
+
+                    Copy
+
+                </button>
+
+            </div>
+
+            <button class="offer-btn"
+                data-code="WELCOME30">
+
+                Use Offer
+
+            </button>
+
+        </div>
+
+
+        <!-- OFFER 2 -->
+
+        <div class="offer-box">
+
+            <div class="offer-top">
+
+                <div class="offer-icon-box">
+                    <i class="fa-solid fa-truck-fast"></i>
+                </div>
+
+                <span class="offer-tag">
+                    FREE
+                </span>
+
+            </div>
+
+            <h3>Free Delivery</h3>
+
+            <p>
+                Enjoy free delivery on orders above ₹499.
+            </p>
+
+            <div class="coupon">
+
+                <span>Code: <strong>FREEDEL</strong></span>
+
+                <button class="copy-btn"
+                    data-code="FREEDEL">
+
+                    Copy
+
+                </button>
+
+            </div>
+
+            <button class="offer-btn"
+                data-code="FREEDEL">
+
+                Use Offer
+
+            </button>
+
+        </div>
+
+
+        <!-- OFFER 3 -->
+
+        <div class="offer-box">
+
+            <div class="offer-top">
+
+                <div class="offer-icon-box">
+                    <i class="fa-solid fa-burger"></i>
+                </div>
+
+                <span class="offer-tag">
+                    ₹100 OFF
+                </span>
+
+            </div>
+
+            <h3>Save ₹100</h3>
+
+            <p>
+                Get ₹100 off on orders above ₹699.
+            </p>
+
+            <div class="coupon">
+
+                <span>Code: <strong>SAVE100</strong></span>
+
+                <button class="copy-btn"
+                    data-code="SAVE100">
+
+                    Copy
+
+                </button>
+
+            </div>
+
+            <button class="offer-btn"
+                data-code="SAVE100">
+
+                Use Offer
+
+            </button>
+
+        </div>
+
+
+        <!-- OFFER 4 -->
+
+        <div class="offer-box">
+
+            <div class="offer-top">
+
+                <div class="offer-icon-box">
+                    <i class="fa-solid fa-pizza-slice"></i>
+                </div>
+
+                <span class="offer-tag">
+                    20% OFF
+                </span>
+
+            </div>
+
+            <h3>Weekend Special</h3>
+
+            <p>
+                Get 20% off on selected weekend orders.
+            </p>
+
+            <div class="coupon">
+
+                <span>Code: <strong>WEEKEND20</strong></span>
+
+                <button class="copy-btn"
+                    data-code="WEEKEND20">
+
+                    Copy
+
+                </button>
+
+            </div>
+
+            <button class="offer-btn"
+                data-code="WEEKEND20">
+
+                Use Offer
+
+            </button>
+
+        </div>
+
+
+        <!-- OFFER 5 -->
+
+        <div class="offer-box">
+
+            <div class="offer-top">
+
+                <div class="offer-icon-box">
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <span class="offer-tag">
+                    ₹150 OFF
+                </span>
+
+            </div>
+
+            <h3>Big Savings</h3>
+
+            <p>
+                Save ₹150 on orders above ₹999.
+            </p>
+
+            <div class="coupon">
+
+                <span>Code: <strong>SAVE150</strong></span>
+
+                <button class="copy-btn"
+                    data-code="SAVE150">
+
+                    Copy
+
+                </button>
+
+            </div>
+
+            <button class="offer-btn"
+                data-code="SAVE150">
+
+                Use Offer
+
+            </button>
+
+        </div>
+
+
+        <!-- OFFER 6 -->
+
+        <div class="offer-box">
+
+            <div class="offer-top">
+
+                <div class="offer-icon-box">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <span class="offer-tag">
+                    25% OFF
+                </span>
+
+            </div>
+
+            <h3>Foodie Special</h3>
+
+            <p>
+                Enjoy 25% off on your favourite meals.
+            </p>
+
+            <div class="coupon">
+
+                <span>Code: <strong>FOODIE25</strong></span>
+
+                <button class="copy-btn"
+                    data-code="FOODIE25">
+
+                    Copy
+
+                </button>
+
+            </div>
+
+            <button class="offer-btn"
+                data-code="FOODIE25">
+
+                Use Offer
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     HOW TO USE
+========================================= -->
+
+<section class="how-offers-work">
+
+    <h2>How to Use an Offer</h2>
+
+    <div class="offer-steps">
+
+        <div class="offer-step">
+
+            <span>1</span>
+
+            <h3>Choose an Offer</h3>
+
+            <p>
+                Select your favourite deal.
+            </p>
+
+        </div>
+
+
+        <div class="offer-step">
+
+            <span>2</span>
+
+            <h3>Copy the Code</h3>
+
+            <p>
+                Copy the coupon code.
+            </p>
+
+        </div>
+
+
+        <div class="offer-step">
+
+            <span>3</span>
+
+            <h3>Place Your Order</h3>
+
+            <p>
+                Apply the code at checkout.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>🍔 QuickBite</h2>
+
+        <p>
+            Fresh Food • Fast Delivery • Best Restaurants
+        </p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="restaurants.html">Restaurants</a>
+
+            <a href="offers.html">Offers</a>
+
+            <a href="about.html">About</a>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <p>
+            © 2026 QuickBite. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+<script src="js/app.js"></script>
+<script src="js/offers.js"></script>
+
+</body>
+
+</html>

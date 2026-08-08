@@ -1,0 +1,121 @@
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about{
+    width:90%;
+    max-width:900px;
+    margin:60px auto;
+    text-align:center;
+}
+
+.about h1{
+    font-size:38px;
+    color:#ff6b35;
+    margin-bottom:20px;
+}
+
+.about-text{
+    font-size:17px;
+    color:#555;
+    line-height:1.8;
+}
+
+/* =========================
+   MISSION
+========================= */
+
+.mission{
+    width:90%;
+    max-width:800px;
+    margin:60px auto;
+    text-align:center;
+}
+
+.mission h2{
+    font-size:30px;
+    margin-bottom:15px;
+    color:#333;
+}
+
+.mission p{
+    color:#666;
+    font-size:16px;
+    line-height:1.8;
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.features{
+    width:90%;
+    margin:70px auto;
+}
+
+.features h2{
+    text-align:center;
+    font-size:30px;
+    margin-bottom:40px;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.feature-card{
+    background:#fff;
+    padding:30px 20px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-6px);
+}
+
+.feature-card i{
+    font-size:40px;
+    color:#ff6b35;
+    margin-bottom:15px;
+}
+
+.feature-card h3{
+    margin-bottom:10px;
+    color:#333;
+}
+
+.feature-card p{
+    color:#666;
+    font-size:15px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+.about h1{
+    font-size:30px;
+}
+
+.mission h2,
+.features h2{
+    font-size:26px;
+}
+
+.about-text,
+.mission p{
+    font-size:15px;
+}
+
+.feature-grid{
+    grid-template-columns:1fr;
+}
+
+}

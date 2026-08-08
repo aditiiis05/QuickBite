@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order History | QuickBite</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/order-history.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- =========================================
+     NAVBAR
+========================================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="index.html">🍔 QuickBite</a>
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="restaurants.html">Restaurants</a>
+            </li>
+
+            <li>
+                <a href="offers.html">Offers</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+            <li>
+                <a href="login.html">Login</a>
+            </li>
+
+            <li>
+                <a href="cart.html">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Cart
+
+                    <span id="cart-count">0</span>
+
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================================
+     PAGE BANNER
+========================================= -->
+
+<section class="order-banner">
+
+    <h1>Order History</h1>
+
+    <p>View your previous QuickBite orders.</p>
+
+</section>
+
+
+<!-- =========================================
+     ORDER HISTORY
+========================================= -->
+
+<section class="order-history-section">
+
+    <div class="order-container">
+
+        <div class="order-heading">
+
+            <h2>My Orders</h2>
+
+            <a href="restaurants.html">
+                Order Food
+            </a>
+
+        </div>
+
+
+        <!-- ORDER 1 -->
+
+        <div class="order-card">
+
+            <div class="order-top">
+
+                <div>
+                    <span class="order-label">Order ID</span>
+                    <strong>#QB1025</strong>
+                </div>
+
+                <span class="order-status delivered">
+                    Delivered
+                </span>
+
+            </div>
+
+
+            <div class="order-details">
+
+                <div class="order-info">
+
+                    <h3>Green Garden</h3>
+
+                    <p>
+                        <i class="fa-regular fa-calendar"></i>
+                        05 August 2026
+                    </p>
+
+                </div>
+
+
+                <div class="order-items">
+
+                    <p>Paneer Tikka × 1</p>
+                    <p>Veg Biryani × 1</p>
+
+                </div>
+
+
+                <div class="order-price">
+
+                    <span>Total</span>
+
+                    <strong>₹520</strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="order-bottom">
+
+                <span>
+                    <i class="fa-solid fa-check"></i>
+                    Delivered successfully
+                </span>
+
+                <button class="reorder-btn">
+
+                    <i class="fa-solid fa-rotate-right"></i>
+                    Reorder
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ORDER 2 -->
+
+        <div class="order-card">
+
+            <div class="order-top">
+
+                <div>
+                    <span class="order-label">Order ID</span>
+                    <strong>#QB1024</strong>
+                </div>
+
+                <span class="order-status delivered">
+                    Delivered
+                </span>
+
+            </div>
+
+
+            <div class="order-details">
+
+                <div class="order-info">
+
+                    <h3>Pizza Palace</h3>
+
+                    <p>
+                        <i class="fa-regular fa-calendar"></i>
+                        01 August 2026
+                    </p>
+
+                </div>
+
+
+                <div class="order-items">
+
+                    <p>Margherita Pizza × 1</p>
+                    <p>Garlic Bread × 1</p>
+
+                </div>
+
+
+                <div class="order-price">
+
+                    <span>Total</span>
+
+                    <strong>₹450</strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="order-bottom">
+
+                <span>
+                    <i class="fa-solid fa-check"></i>
+                    Delivered successfully
+                </span>
+
+                <button class="reorder-btn">
+
+                    <i class="fa-solid fa-rotate-right"></i>
+                    Reorder
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ORDER 3 -->
+
+        <div class="order-card">
+
+            <div class="order-top">
+
+                <div>
+                    <span class="order-label">Order ID</span>
+                    <strong>#QB1023</strong>
+                </div>
+
+                <span class="order-status cancelled">
+                    Cancelled
+                </span>
+
+            </div>
+
+
+            <div class="order-details">
+
+                <div class="order-info">
+
+                    <h3>BBQ Nation</h3>
+
+                    <p>
+                        <i class="fa-regular fa-calendar"></i>
+                        28 July 2026
+                    </p>
+
+                </div>
+
+
+                <div class="order-items">
+
+                    <p>Grilled Chicken × 1</p>
+                    <p>Chicken Wings × 1</p>
+
+                </div>
+
+
+                <div class="order-price">
+
+                    <span>Total</span>
+
+                    <strong>₹680</strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="order-bottom">
+
+                <span class="cancel-text">
+                    <i class="fa-solid fa-xmark"></i>
+                    Order cancelled
+                </span>
+
+                <button class="reorder-btn">
+
+                    <i class="fa-solid fa-rotate-right"></i>
+                    Reorder
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- EMPTY ORDER MESSAGE -->
+
+        <div id="no-orders" class="no-orders">
+
+            <i class="fa-solid fa-receipt"></i>
+
+            <h3>No Orders Yet</h3>
+
+            <p>Your previous orders will appear here.</p>
+
+            <a href="restaurants.html">
+                Browse Restaurants
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>🍔 QuickBite</h2>
+
+        <p>
+            Fresh Food • Fast Delivery • Best Restaurants
+        </p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="restaurants.html">Restaurants</a>
+
+            <a href="offers.html">Offers</a>
+
+            <a href="about.html">About</a>
+
+            <a href="contact.html">Contact</a>
+
+            <a href="faq.html">FAQ</a>
+
+        </div>
+
+        <p>
+            © 2026 QuickBite. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/app.js"></script>
+<script type="module" src="js/orders.js"></script>
+
+</body>
+
+</html>

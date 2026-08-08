@@ -1,0 +1,502 @@
+/* =========================================
+   QUICKBITE LOGIN PAGE
+========================================= */
+
+/* =========================
+   LOGIN SECTION
+========================= */
+
+.login-section {
+    min-height: calc(100vh - 80px);
+    padding: 60px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(circle at top left, rgba(255, 107, 53, 0.12), transparent 35%),
+        radial-gradient(circle at bottom right, rgba(255, 154, 60, 0.12), transparent 35%),
+        #fff8f5;
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Decorative circles */
+
+.login-section::before {
+    content: "";
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 107, 53, 0.08);
+
+    top: -100px;
+    left: -100px;
+}
+
+.login-section::after {
+    content: "";
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 154, 60, 0.08);
+
+    bottom: -160px;
+    right: -120px;
+}
+
+
+/* =========================
+   LOGIN BOX
+========================= */
+
+.login-box {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 430px;
+
+    padding: 42px 40px;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    border: 1px solid rgba(255, 107, 53, 0.12);
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.10),
+        0 5px 20px rgba(255, 107, 53, 0.08);
+
+    text-align: center;
+
+    backdrop-filter: blur(10px);
+
+    animation: loginAppear 0.6s ease;
+}
+
+@keyframes loginAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================
+   LOGIN ICON
+========================= */
+
+.login-icon {
+    width: 78px;
+    height: 78px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        #ff6b35,
+        #ff9a3c
+    );
+
+    color: #fff;
+
+    border-radius: 50%;
+
+    font-size: 30px;
+
+    box-shadow:
+        0 10px 25px rgba(255, 107, 53, 0.30);
+
+    position: relative;
+}
+
+
+/* Small ring */
+
+.login-icon::after {
+    content: "";
+
+    position: absolute;
+
+    width: 92px;
+    height: 92px;
+
+    border: 1px solid rgba(255, 107, 53, 0.20);
+
+    border-radius: 50%;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.login-box h1 {
+    font-size: 30px;
+    font-weight: 700;
+
+    color: #252525;
+
+    margin-bottom: 7px;
+}
+
+.login-box > p {
+    color: #888;
+
+    font-size: 14px;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   INPUT GROUP
+========================= */
+
+.input-group {
+    text-align: left;
+
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: #333;
+
+    margin-bottom: 8px;
+}
+
+
+/* =========================
+   INPUT BOX
+========================= */
+
+.input-box {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+}
+
+.input-box > i {
+    position: absolute;
+
+    left: 16px;
+
+    color: #aaa;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+
+    z-index: 2;
+}
+
+.input-box input {
+    width: 100%;
+    height: 52px;
+
+    padding: 0 45px 0 44px;
+
+    border: 1.5px solid #e5e5e5;
+
+    border-radius: 11px;
+
+    outline: none;
+
+    background: #fafafa;
+
+    color: #333;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    transition:
+        border-color 0.3s,
+        background 0.3s,
+        box-shadow 0.3s;
+}
+
+.input-box input::placeholder {
+    color: #aaa;
+}
+
+.input-box input:focus {
+    background: #fff;
+
+    border-color: #ff6b35;
+
+    box-shadow:
+        0 0 0 4px rgba(255, 107, 53, 0.10);
+}
+
+.input-box input:focus ~ i {
+    color: #ff6b35;
+}
+
+
+/* =========================
+   PASSWORD TOGGLE
+========================= */
+
+.password-toggle {
+    position: absolute;
+
+    right: 14px;
+
+    width: 30px;
+    height: 30px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #999;
+
+    cursor: pointer;
+
+    border-radius: 50%;
+
+    transition: 0.25s;
+}
+
+.password-toggle:hover {
+    color: #ff6b35;
+
+    background: #fff0e9;
+}
+
+
+/* =========================
+   LOGIN OPTIONS
+========================= */
+
+.login-options {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin: 2px 0 24px;
+
+    font-size: 12px;
+}
+
+.login-options label {
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+    color: #777;
+
+    cursor: pointer;
+}
+
+.login-options input {
+    width: 14px;
+    height: 14px;
+
+    accent-color: #ff6b35;
+
+    cursor: pointer;
+}
+
+.login-options a {
+    color: #ff6b35;
+
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+.login-options a:hover {
+    color: #e85a2b;
+
+    text-decoration: underline;
+}
+
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.login-btn {
+    width: 100%;
+
+    margin: 0;
+
+    padding: 14px;
+
+    border-radius: 11px;
+
+    background: linear-gradient(
+        135deg,
+        #ff6b35,
+        #ff8a45
+    );
+
+    font-size: 15px;
+
+    box-shadow:
+        0 8px 20px rgba(255, 107, 53, 0.25);
+
+    transition:
+        transform 0.25s,
+        box-shadow 0.25s,
+        background 0.25s;
+}
+
+.login-btn:hover {
+    background: linear-gradient(
+        135deg,
+        #e85a2b,
+        #ff7b35
+    );
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(255, 107, 53, 0.30);
+}
+
+
+/* =========================
+   DIVIDER
+========================= */
+
+.divider {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 28px 0 22px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+
+    flex: 1;
+
+    height: 1px;
+
+    background: #e8e8e8;
+}
+
+.divider span {
+    color: #aaa;
+
+    font-size: 11px;
+
+    font-weight: 500;
+}
+
+
+/* =========================
+   REGISTER TEXT
+========================= */
+
+.register-text {
+    margin: 0 !important;
+
+    color: #777;
+
+    font-size: 13px !important;
+}
+
+.register-text a {
+    color: #ff6b35;
+
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+.register-text a:hover {
+    color: #e85a2b;
+
+    text-decoration: underline;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .login-section {
+        min-height: calc(100vh - 120px);
+
+        padding: 40px 15px;
+    }
+
+    .login-box {
+        max-width: 420px;
+
+        padding: 35px 25px;
+
+        border-radius: 20px;
+    }
+
+    .login-icon {
+        width: 70px;
+        height: 70px;
+
+        font-size: 27px;
+    }
+
+    .login-box h1 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .login-section {
+        padding: 30px 12px;
+    }
+
+    .login-box {
+        padding: 30px 20px;
+    }
+
+    .login-options {
+        font-size: 11px;
+    }
+
+}

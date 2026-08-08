@@ -1,0 +1,141 @@
+/* =========================
+   CONTACT BANNER
+========================= */
+
+.contact-banner {
+    background: #fff8f5;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact-banner h1 {
+    font-size: 38px;
+    color: #2d2d2d;
+    margin-bottom: 10px;
+}
+
+.contact-banner p {
+    color: #777;
+    font-size: 16px;
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section {
+    padding: 70px 20px;
+    background: #f8f8f8;
+}
+
+.contact-container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+
+/* =========================
+   CONTACT INFO
+========================= */
+
+.contact-info,
+.contact-form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.contact-info h2,
+.contact-form h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #2d2d2d;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.contact-item i {
+    color: #ff6b35;
+    font-size: 20px;
+    width: 25px;
+}
+
+.contact-item h3 {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.contact-item p {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* =========================
+   CONTACT FORM
+========================= */
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px 15px;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ff6b35;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form .btn {
+    margin: 0;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-banner h1 {
+        font-size: 30px;
+    }
+
+    .contact-section {
+        padding: 50px 15px;
+    }
+
+}

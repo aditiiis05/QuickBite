@@ -1,0 +1,153 @@
+/* =========================================
+   QUICKBITE TERMS & CONDITIONS
+========================================= */
+
+
+/* =========================================
+   PAGE BANNER
+========================================= */
+
+.terms-banner {
+    background: #ff6b35;
+    color: #ffffff;
+
+    text-align: center;
+
+    padding: 55px 20px;
+}
+
+.terms-banner h1 {
+    margin: 0 0 8px;
+
+    font-size: 36px;
+}
+
+.terms-banner p {
+    margin: 0;
+
+    font-size: 14px;
+
+    opacity: 0.9;
+}
+
+
+/* =========================================
+   TERMS SECTION
+========================================= */
+
+.terms-section {
+    background: #f8f8f8;
+
+    min-height: 65vh;
+
+    padding: 45px 20px 70px;
+}
+
+.terms-container {
+    width: 90%;
+    max-width: 850px;
+
+    margin: auto;
+}
+
+
+/* =========================================
+   TERMS CARD
+========================================= */
+
+.terms-card {
+    background: #ffffff;
+
+    padding: 25px 30px;
+
+    margin-bottom: 15px;
+
+    border-radius: 12px;
+
+    border: 1px solid #eeeeee;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.terms-card h2 {
+    margin: 0 0 10px;
+
+    color: #333333;
+
+    font-size: 18px;
+}
+
+.terms-card p {
+    margin: 0;
+
+    color: #666666;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   TERMS ICON
+========================================= */
+
+.terms-icon {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 15px;
+
+    border-radius: 50%;
+
+    background: #fff0e9;
+
+    color: #ff6b35;
+
+    font-size: 21px;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .terms-banner {
+        padding: 45px 15px;
+    }
+
+    .terms-banner h1 {
+        font-size: 28px;
+    }
+
+    .terms-banner p {
+        font-size: 13px;
+    }
+
+    .terms-section {
+        padding: 35px 15px 50px;
+    }
+
+    .terms-container {
+        width: 100%;
+    }
+
+    .terms-card {
+        padding: 22px;
+    }
+
+    .terms-card h2 {
+        font-size: 17px;
+    }
+
+    .terms-card p {
+        font-size: 12px;
+    }
+
+}

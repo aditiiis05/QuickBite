@@ -1,0 +1,400 @@
+/* =========================================
+   QUICKBITE FOOD DETAILS
+========================================= */
+
+
+/* =========================================
+   BREADCRUMB
+========================================= */
+
+.food-breadcrumb {
+    width: 90%;
+    max-width: 1200px;
+    margin: 25px auto 10px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 13px;
+    color: #777;
+}
+
+.food-breadcrumb a {
+    color: #ff6b35;
+    text-decoration: none;
+}
+
+.food-breadcrumb i {
+    font-size: 10px;
+    color: #aaa;
+}
+
+
+/* =========================================
+   FOOD DETAILS SECTION
+========================================= */
+
+.food-details-section {
+    min-height: 70vh;
+    padding: 45px 20px 70px;
+
+    background: #f8f8f8;
+}
+
+
+/* =========================================
+   MAIN CARD
+========================================= */
+
+.food-details-card {
+    width: 90%;
+    max-width: 1050px;
+    margin: auto;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================
+   FOOD IMAGE
+========================================= */
+
+.food-image-box {
+    min-height: 480px;
+    overflow: hidden;
+}
+
+.food-image-box img {
+    width: 100%;
+    height: 100%;
+
+    min-height: 480px;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.food-image-box:hover img {
+    transform: scale(1.04);
+}
+
+
+/* =========================================
+   FOOD INFORMATION
+========================================= */
+
+.food-info {
+    padding: 50px 45px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* =========================================
+   BADGE
+========================================= */
+
+.food-badge {
+    display: inline-block;
+
+    width: fit-content;
+
+    padding: 7px 13px;
+
+    border-radius: 20px;
+
+    background: #eaf8ef;
+
+    color: #239b56;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   FOOD NAME
+========================================= */
+
+.food-info h1 {
+    margin: 0 0 15px;
+
+    color: #2d2d2d;
+
+    font-size: 34px;
+    line-height: 1.2;
+}
+
+
+/* =========================================
+   RATING
+========================================= */
+
+.food-rating {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    margin-bottom: 20px;
+
+    color: #777;
+
+    font-size: 13px;
+}
+
+.food-rating span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.food-rating i {
+    color: #f4b400;
+}
+
+.food-rating strong {
+    color: #333;
+}
+
+
+/* =========================================
+   PRICE
+========================================= */
+
+.food-price {
+    margin: 5px 0 18px;
+
+    color: #ff6b35;
+
+    font-size: 28px;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.food-description {
+    color: #777;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   QUANTITY
+========================================= */
+
+.food-quantity {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    max-width: 300px;
+
+    margin-bottom: 25px;
+
+    color: #444;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+
+    border: 1px solid #ddd;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.quantity-control button {
+    width: 38px;
+    height: 36px;
+
+    border: none;
+
+    background: #fff;
+
+    color: #ff6b35;
+
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+.quantity-control button:hover {
+    background: #fff3ee;
+}
+
+.quantity-control span {
+    width: 40px;
+
+    text-align: center;
+
+    color: #333;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   ADD TO CART
+========================================= */
+
+.add-cart-btn {
+    width: 100%;
+    max-width: 300px;
+
+    padding: 14px 20px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #ff6b35;
+    color: #fff;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.add-cart-btn:hover {
+    background: #e85a28;
+
+    transform: translateY(-2px);
+}
+
+.add-cart-btn i {
+    margin-right: 7px;
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.back-btn {
+    width: fit-content;
+
+    margin-top: 15px;
+
+    color: #666;
+
+    text-decoration: none;
+
+    font-size: 13px;
+}
+
+.back-btn:hover {
+    color: #ff6b35;
+}
+
+.back-btn i {
+    margin-right: 6px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .food-breadcrumb {
+        width: 92%;
+    }
+
+    .food-details-section {
+        padding: 30px 15px 50px;
+    }
+
+    .food-details-card {
+        width: 100%;
+
+        grid-template-columns: 1fr;
+    }
+
+    .food-image-box {
+        min-height: 300px;
+    }
+
+    .food-image-box img {
+        min-height: 300px;
+        height: 300px;
+    }
+
+    .food-info {
+        padding: 35px 25px;
+    }
+
+    .food-info h1 {
+        font-size: 28px;
+    }
+
+    .food-price {
+        font-size: 25px;
+    }
+
+    .add-cart-btn {
+        max-width: 100%;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .food-breadcrumb {
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .food-info {
+        padding: 30px 20px;
+    }
+
+    .food-info h1 {
+        font-size: 24px;
+    }
+
+    .food-rating {
+        gap: 12px;
+    }
+
+    .food-quantity {
+        max-width: 100%;
+    }
+
+}

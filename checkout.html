@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | QuickBite</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- =========================================
+     NAVBAR
+========================================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="index.html">🍔 QuickBite</a>
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="restaurants.html">Restaurants</a>
+            </li>
+
+            <li>
+                <a href="offers.html">Offers</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+            <li>
+                <a href="login.html">Login</a>
+            </li>
+
+            <li>
+                <a href="cart.html" class="active">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Cart
+
+                    <span id="cart-count">0</span>
+
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================================
+     CHECKOUT BANNER
+========================================= -->
+
+<section class="checkout-banner">
+
+    <h1>Checkout</h1>
+
+    <p>Complete your order and enjoy your meal!</p>
+
+</section>
+
+
+<!-- =========================================
+     CHECKOUT CONTAINER
+========================================= -->
+
+<section class="checkout-container">
+
+
+    <!-- =====================================
+         DELIVERY DETAILS
+    ====================================== -->
+
+    <div class="checkout-details">
+
+        <div class="checkout-card">
+
+            <h2>
+                <i class="fa-solid fa-location-dot"></i>
+                Delivery Details
+            </h2>
+
+            <form id="checkoutForm">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="fullName">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            placeholder="Enter your full name"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Enter phone number"
+                            maxlength="10"
+                            required>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="address">
+                        Delivery Address
+                    </label>
+
+                    <textarea
+                        id="address"
+                        rows="3"
+                        placeholder="Enter your complete address"
+                        required></textarea>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="city">
+                            City
+                        </label>
+
+                        <input
+                            type="text"
+                            id="city"
+                            placeholder="Enter city"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="pincode">
+                            PIN Code
+                        </label>
+
+                        <input
+                            type="text"
+                            id="pincode"
+                            placeholder="Enter PIN code"
+                            maxlength="6"
+                            required>
+
+                    </div>
+
+                </div>
+
+            </form>
+
+        </div>
+
+
+        <!-- =====================================
+             PAYMENT METHOD
+        ====================================== -->
+
+        <div class="checkout-card">
+
+            <h2>
+                <i class="fa-solid fa-credit-card"></i>
+                Payment Method
+            </h2>
+
+
+            <div class="payment-options">
+
+
+                <label class="payment-option">
+
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="cod"
+                        checked>
+
+                    <span class="payment-icon">
+                        <i class="fa-solid fa-money-bill-wave"></i>
+                    </span>
+
+                    <span>
+                        <strong>Cash on Delivery</strong>
+                        <small>Pay when your order arrives</small>
+                    </span>
+
+                </label>
+
+
+                <label class="payment-option">
+
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="upi">
+
+                    <span class="payment-icon">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </span>
+
+                    <span>
+                        <strong>UPI</strong>
+                        <small>Pay using UPI</small>
+                    </span>
+
+                </label>
+
+
+                <label class="payment-option">
+
+                    <input
+                        type="radio"
+                        name="payment"
+                        value="card">
+
+                    <span class="payment-icon">
+                        <i class="fa-solid fa-credit-card"></i>
+                    </span>
+
+                    <span>
+                        <strong>Credit / Debit Card</strong>
+                        <small>Secure card payment</small>
+                    </span>
+
+                </label>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         ORDER SUMMARY
+    ====================================== -->
+
+    <div class="checkout-summary">
+
+        <div class="checkout-card">
+
+            <h2>
+                <i class="fa-solid fa-receipt"></i>
+                Order Summary
+            </h2>
+
+
+            <div id="checkout-items">
+
+                <!-- Items will be loaded by JavaScript -->
+
+            </div>
+
+
+            <hr>
+
+
+            <div class="summary-row">
+
+                <span>Subtotal</span>
+
+                <strong id="checkout-subtotal">
+                    ₹0
+                </strong>
+
+            </div>
+
+
+            <div class="summary-row">
+
+                <span>Delivery Fee</span>
+
+                <strong>
+                    ₹40
+                </strong>
+
+            </div>
+
+
+            <div class="summary-row">
+
+                <span>GST (5%)</span>
+
+                <strong id="checkout-gst">
+                    ₹0
+                </strong>
+
+            </div>
+
+
+            <hr>
+
+
+            <div class="summary-row grand-total">
+
+                <span>Total</span>
+
+                <strong id="checkout-total">
+                    ₹0
+                </strong>
+
+            </div>
+
+
+            <button
+                type="button"
+                class="place-order-btn"
+                id="placeOrderBtn">
+
+                <i class="fa-solid fa-check"></i>
+
+                Place Order
+
+            </button>
+
+
+            <a href="cart.html" class="back-cart">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back to Cart
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>🍔 QuickBite</h2>
+
+        <p>
+            Fresh Food • Fast Delivery • Best Restaurants
+        </p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="restaurants.html">Restaurants</a>
+
+            <a href="offers.html">Offers</a>
+
+            <a href="about.html">About</a>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <p>
+            © 2026 QuickBite. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+<script src="js/app.js"></script>
+<script type="module" src="js/checkout.js"></script>
+
+</body>
+
+</html>

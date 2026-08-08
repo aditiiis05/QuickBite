@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | QuickBite</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- =========================================
+     NAVBAR
+========================================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="index.html">🍔 QuickBite</a>
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="restaurants.html">Restaurants</a>
+            </li>
+
+            <li>
+                <a href="offers.html">Offers</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+            <li>
+                <a href="login.html">Login</a>
+            </li>
+
+            <li>
+                <a href="cart.html">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Cart
+
+                    <span id="cart-count">0</span>
+
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================================
+     PROFILE
+========================================= -->
+
+<section class="profile-section">
+
+    <div class="profile-container">
+
+        <!-- PROFILE HEADER -->
+
+        <div class="profile-header">
+
+            <div class="profile-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div class="profile-heading">
+
+                <h1>My Profile</h1>
+
+                <p>Manage your QuickBite account</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROFILE DETAILS -->
+
+        <div class="profile-card">
+
+            <h2>
+                <i class="fa-regular fa-user"></i>
+                Personal Information
+            </h2>
+
+
+            <div class="profile-grid">
+
+                <div class="profile-field">
+
+                    <label>Full Name</label>
+
+                    <div class="field-box">
+                        <i class="fa-regular fa-user"></i>
+
+                        <input
+                            type="text"
+                            id="profile-name"
+                            value="QuickBite User">
+                    </div>
+
+                </div>
+
+
+                <div class="profile-field">
+
+                    <label>Email Address</label>
+
+                    <div class="field-box">
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="profile-email"
+                            value="user@example.com">
+                    </div>
+
+                </div>
+
+
+                <div class="profile-field">
+
+                    <label>Phone Number</label>
+
+                    <div class="field-box">
+                        <i class="fa-solid fa-phone"></i>
+
+                        <input
+                            type="tel"
+                            id="profile-phone"
+                            placeholder="Enter phone number">
+                    </div>
+
+                </div>
+
+
+                <div class="profile-field">
+
+                    <label>City</label>
+
+                    <div class="field-box">
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <input
+                            type="text"
+                            id="profile-city"
+                            placeholder="Enter your city">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <button
+                class="save-profile-btn"
+                id="save-profile">
+
+                <i class="fa-solid fa-check"></i>
+
+                Save Changes
+
+            </button>
+
+        </div>
+
+
+        <!-- QUICK LINKS -->
+
+        <div class="profile-links">
+
+            <a href="order-history.html">
+
+                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                <span>
+                    <strong>Order History</strong>
+                    <small>View your previous orders</small>
+                </span>
+
+                <i class="fa-solid fa-chevron-right arrow"></i>
+
+            </a>
+
+
+            <a href="cart.html">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>
+                    <strong>My Cart</strong>
+                    <small>View items in your cart</small>
+                </span>
+
+                <i class="fa-solid fa-chevron-right arrow"></i>
+
+            </a>
+
+
+            <a href="forgot-password.html">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <span>
+                    <strong>Change Password</strong>
+                    <small>Update your account password</small>
+                </span>
+
+                <i class="fa-solid fa-chevron-right arrow"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>🍔 QuickBite</h2>
+
+        <p>
+            Fresh Food • Fast Delivery • Best Restaurants
+        </p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="restaurants.html">Restaurants</a>
+
+            <a href="offers.html">Offers</a>
+
+            <a href="about.html">About</a>
+
+            <a href="contact.html">Contact</a>
+
+            <a href="faq.html">FAQ</a>
+
+        </div>
+
+        <p>
+            © 2026 QuickBite. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+<script src="js/app.js"></script>
+<script type="module" src="js/profile.js"></script>
+
+</body>
+
+</html>

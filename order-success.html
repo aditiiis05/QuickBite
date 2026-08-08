@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Successful | QuickBite</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/order-success.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- =========================================
+     NAVBAR
+========================================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="index.html">🍔 QuickBite</a>
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="restaurants.html">Restaurants</a>
+            </li>
+
+            <li>
+                <a href="offers.html">Offers</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+            <li>
+                <a href="login.html">Login</a>
+            </li>
+
+            <li>
+                <a href="cart.html">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Cart
+
+                    <span id="cart-count">0</span>
+
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================================
+     SUCCESS SECTION
+========================================= -->
+
+<section class="success-section">
+
+    <div class="success-card">
+
+        <div class="success-icon">
+            <i class="fa-solid fa-check"></i>
+        </div>
+
+        <h1>Order Placed Successfully!</h1>
+
+        <p class="success-message">
+            Thank you for ordering with QuickBite.
+            Your delicious food is on its way!
+        </p>
+
+
+        <!-- ORDER ID -->
+
+        <div class="order-id-box">
+
+            <span>Order ID</span>
+
+            <strong id="order-id">
+                Loading...
+            </strong>
+
+        </div>
+
+
+        <!-- ORDER DETAILS -->
+
+        <div class="success-details">
+
+            <div class="detail-item">
+
+                <i class="fa-solid fa-user"></i>
+
+                <div>
+                    <span>Customer</span>
+                    <strong id="customer-name">—</strong>
+                </div>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <i class="fa-solid fa-credit-card"></i>
+
+                <div>
+                    <span>Payment</span>
+                    <strong id="payment-method">—</strong>
+                </div>
+
+            </div>
+
+
+            <div class="detail-item">
+
+                <i class="fa-solid fa-calendar"></i>
+
+                <div>
+                    <span>Order Date</span>
+                    <strong id="order-date">—</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ORDER ITEMS SUMMARY -->
+
+        <div class="success-items-box" id="success-items-box">
+            <h3>Your Items</h3>
+            <div id="success-items"></div>
+            <div class="success-total-row">
+                <span>Total Paid</span>
+                <strong id="success-total"></strong>
+            </div>
+        </div>
+
+
+        <!-- BUTTONS -->
+
+        <div class="success-buttons">
+
+            <a href="order-history.html" class="btn" id="view-history-link">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                View Orders
+            </a>
+
+            <a href="restaurants.html" class="btn">
+                <i class="fa-solid fa-utensils"></i>
+                Order More
+            </a>
+
+            <a href="index.html" class="btn btn-outline">
+                <i class="fa-solid fa-house"></i>
+                Back to Home
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>🍔 QuickBite</h2>
+
+        <p>
+            Fresh Food • Fast Delivery • Best Restaurants
+        </p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="restaurants.html">Restaurants</a>
+            <a href="offers.html">Offers</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <p>
+            © 2026 QuickBite. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+<script src="js/app.js"></script>
+<script src="js/order-success.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+/* =========================================
+   QUICKBITE PRIVACY POLICY
+========================================= */
+
+
+/* =========================================
+   BANNER
+========================================= */
+
+.privacy-banner {
+    background: #ff6b35;
+    color: #ffffff;
+
+    text-align: center;
+
+    padding: 55px 20px;
+}
+
+.privacy-banner h1 {
+    margin: 0 0 8px;
+
+    font-size: 36px;
+}
+
+.privacy-banner p {
+    margin: 0;
+
+    font-size: 14px;
+
+    opacity: 0.9;
+}
+
+
+/* =========================================
+   PRIVACY SECTION
+========================================= */
+
+.privacy-section {
+    background: #f8f8f8;
+
+    min-height: 65vh;
+
+    padding: 45px 20px 70px;
+}
+
+.privacy-container {
+    width: 90%;
+    max-width: 850px;
+
+    margin: auto;
+}
+
+
+/* =========================================
+   PRIVACY CARD
+========================================= */
+
+.privacy-card {
+    background: #ffffff;
+
+    padding: 25px 30px;
+
+    margin-bottom: 15px;
+
+    border-radius: 12px;
+
+    border: 1px solid #eeeeee;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.privacy-card h2 {
+    margin: 0 0 10px;
+
+    color: #333;
+
+    font-size: 18px;
+}
+
+.privacy-card p {
+    margin: 0;
+
+    color: #666;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   PRIVACY ICON
+========================================= */
+
+.privacy-icon {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 15px;
+
+    border-radius: 50%;
+
+    background: #fff0e9;
+
+    color: #ff6b35;
+
+    font-size: 21px;
+}
+
+.privacy-card:first-child h2 {
+    margin-bottom: 8px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .privacy-banner {
+        padding: 45px 15px;
+    }
+
+    .privacy-banner h1 {
+        font-size: 28px;
+    }
+
+    .privacy-section {
+        padding: 35px 15px 50px;
+    }
+
+    .privacy-container {
+        width: 100%;
+    }
+
+    .privacy-card {
+        padding: 22px;
+    }
+
+    .privacy-card h2 {
+        font-size: 17px;
+    }
+
+    .privacy-card p {
+        font-size: 12px;
+    }
+
+}

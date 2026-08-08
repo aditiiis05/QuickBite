@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Food Details | QuickBite</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/food-details.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- =========================================
+     NAVBAR
+========================================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="index.html">🍔 QuickBite</a>
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="restaurants.html">Restaurants</a>
+            </li>
+
+            <li>
+                <a href="offers.html">Offers</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+            <li>
+                <a href="login.html">Login</a>
+            </li>
+
+            <li>
+                <a href="cart.html">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Cart
+
+                    <span id="cart-count">0</span>
+
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================================
+     BREADCRUMB
+========================================= -->
+
+<div class="food-breadcrumb">
+
+    <a href="index.html">Home</a>
+
+    <i class="fa-solid fa-chevron-right"></i>
+
+    <a href="restaurants.html">Restaurants</a>
+
+    <i class="fa-solid fa-chevron-right"></i>
+
+    <span>Food Details</span>
+
+</div>
+
+
+<!-- =========================================
+     FOOD DETAILS
+========================================= -->
+
+<section class="food-details-section">
+
+    <div class="food-details-card">
+
+
+        <!-- FOOD IMAGE -->
+
+        <div class="food-image-box">
+
+            <img
+                id="food-image"
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80"
+                alt="Food">
+
+        </div>
+
+
+        <!-- FOOD INFORMATION -->
+
+        <div class="food-info">
+
+            <span class="food-badge" id="food-badge">
+                🟢 Veg
+            </span>
+
+            <h1 id="food-name">
+                Delicious Pizza
+            </h1>
+
+            <div class="food-rating">
+
+                <span>
+                    <i class="fa-solid fa-star"></i>
+                    <strong id="food-rating">4.8</strong>
+                </span>
+
+                <span>
+                    <i class="fa-regular fa-clock"></i>
+                    25 mins
+                </span>
+
+            </div>
+
+
+            <h2 class="food-price">
+                ₹<span id="food-price">299</span>
+            </h2>
+
+
+            <p class="food-description" id="food-description">
+
+                Freshly prepared delicious food made with
+                quality ingredients. Perfect for enjoying
+                a tasty and satisfying meal.
+
+            </p>
+
+
+            <!-- QUANTITY -->
+
+            <div class="food-quantity">
+
+                <span>Quantity</span>
+
+                <div class="quantity-control">
+
+                    <button id="decrease-btn">
+                        −
+                    </button>
+
+                    <span id="quantity">
+                        1
+                    </span>
+
+                    <button id="increase-btn">
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ADD CART -->
+
+            <button
+                class="add-cart-btn"
+                id="add-cart-btn">
+
+                <i class="fa-solid fa-cart-plus"></i>
+
+                Add to Cart
+
+            </button>
+
+
+            <a
+                href="restaurants.html"
+                class="back-btn">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back to Restaurants
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>🍔 QuickBite</h2>
+
+        <p>
+            Fresh Food • Fast Delivery • Best Restaurants
+        </p>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="restaurants.html">
+                Restaurants
+            </a>
+
+            <a href="offers.html">
+                Offers
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+            <a href="faq.html">
+                FAQ
+            </a>
+
+        </div>
+
+        <p>
+            © 2026 QuickBite. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================
+     JAVASCRIPT
+========================================= -->
+
+<script src="js/app.js"></script>
+<script src="js/food-details.js"></script>
+
+</body>
+
+</html>
